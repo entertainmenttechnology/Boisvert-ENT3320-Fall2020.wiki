@@ -49,7 +49,7 @@ Computer with internet access, webcam, microphone (and ideally headphones)
 * [Maya (educational version)](https://www.autodesk.com/education/edu-software/overview?sorting=featured&page=1)  
 * [Blender](https://www.blender.org/)  
 * [Quixel](https://quixel.com/)  
-* [Houdini]((Apprentice): https://www.sidefx.com/buy/#houdini0)  
+* [Houdini](Apprentice)](https://www.sidefx.com/buy/#houdini0)  
 * [TouchDesigner](https://derivative.ca/download)  
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview)  
 * [Miro account](https://miro.com/app)  
@@ -146,24 +146,25 @@ E3: https://live.e3expo.com/
 The class will run like an indie game studio and while it will be broken into four common tech pipeline phases (concept, design, development & launch), teams will be working in tandem. Each class will begin with team check-ins & task allocation, and will end with a debrief on progress by team managers.
 
 ## Course Schedule:
+_This schedule is subject to change, and will be driven by the needs of the project._
 
 Week 1 -- Concept  
 Wednesday – 8.26 – Course Intro, Co-Creation Tools, Project Overview & Skills Assessment  
-HW: Read – [Humanity’s Critical Path: From Weaponry to Livingry, Buckminister Fuller(http://www.designsciencelab.com/resources/HumanitysPath_BF.pdf) 
+HW: Read – [Humanity’s Critical Path: From Weaponry to Livingry, Buckminister Fuller](http://www.designsciencelab.com/resources/HumanitysPath_BF.pdf) 
 
 Week 2 – Concept 
-Monday – 8.31 – Team Formation & Speculative Design Workshop (Futurist Writer’s Room)
-Wednesday – 9.2 – Concept Document & Pitching
+Monday – 8.31 – Team Formation & Speculative Design Workshop (Futurist Writer’s Room)  
+Wednesday – 9.2 – Concept Document & Pitching  
 HW: Read – [Speculative Everything, Anthony Dunne & Fiona Raby](https://drive.google.com/file/d/1T8LxsyRBtcaX8p33EKr5c4ouyr5Nw6mQ/view?usp=sharing)
 
 Week 3 – Concept
 Monday – 9.7 (NO CLASS)  
-Wednesday – 9.9 – World Building Document
-HW: Read – [Making a New Reality, Kamal Sinclair] (https://makinganewreality.org/prelude-making-a-new-reality-f78634d2c7ea) 
+Wednesday – 9.9 – World Building Document  
+HW: Read – [Making a New Reality, Kamal Sinclair](https://makinganewreality.org/prelude-making-a-new-reality-f78634d2c7ea)  
 DUE: Finalize World Building Document
 
-Week 4 – Concept
-Monday – 9.14 – Game Design Document
+Week 4 – Concept  
+Monday – 9.14 – Game Design Document  
 Wednesday – 9.16 – Game Design Document  
 HW: Read – Guild of Future Architects – [20 Decades of 2020 (Pick one story)](https://medium.com/guild-of-future-architects/20-decades/home) 
 DUE: Finalize Game Design Document
@@ -171,13 +172,13 @@ DUE: Finalize Game Design Document
 Week 5 – Design  
 Monday – 9.21 – Story Development – Narrative Design  
 Wednesday – 9.23 – Story Development – Narrative Design  
-HW: Watch – [Writing & Narrative Design: A Relationship] (https://www.youtube.com/watch?v=8FgBctI5ulU)  
+HW: Watch – [Writing & Narrative Design: A Relationship](https://www.youtube.com/watch?v=8FgBctI5ulU)  
 DUE: Finalize Script
 
 Week 6 – Design  
 Tuesday – 9.29 – Game Mechanics  
 Wednesday – 9.30 – Game Mechanics  
-HW: Watch – [Forgiveness Mechanics: Reading Minds for Responsive Game Play] (https://www.youtube.com/watch?v=HCnZhs-92j0)  
+HW: Watch – [Forgiveness Mechanics: Reading Minds for Responsive Game Play](https://www.youtube.com/watch?v=HCnZhs-92j0)  
 DUE: Core Loop Schematic & Paper Prototype
 
 Week 7 – Design  
@@ -232,6 +233,6 @@ Monday – 12.7 – Launch - Testing & Debugging
 Wednesday – 12.9 – Launch - Testing & Debugging
 
 Week 17 – FINAL PLAYTESTING & CRITIQUE  
-Monday – 12.14 – Launch – Porting & Deploying  
+Monday – 12.14 – Launch – Porting & Deploying to Itch.io  
 Wednesday – 12.16 – Launch – Playtesting
 
