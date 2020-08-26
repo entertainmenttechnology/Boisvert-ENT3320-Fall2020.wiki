@@ -117,7 +117,7 @@ The Counseling Services Center supports the educational, emotional and career de
 
 ## Inclusivity:
 Part I. Name + Pronoun Usage
-This course consists of collaborative work. We must therefore strive to create an atmosphere of inclusion and mutual respect: all students will have their chosen gender pronoun(s) and chosen name recognized. If the class roster does not align with your name, gender, and/or pronouns, please inform the instructor.
+This course consists of collaborative work. We must therefore strive to create an atmosphere of inclusion and mutual respect: all students will have their chosen gender pronoun(s) and chosen name recognized. If the class roster does not align with your name, gender, and/or pronouns, please inform the instructor.  
 Part II. Inclusivity Statement
 It is my intent that students from all diverse backgrounds and perspectives be well-served by
 this course, that students’ learning needs be addressed both in and out of class, and that the
@@ -145,89 +145,89 @@ The class will run like an indie game studio and while it will be broken into fo
 
 Week 1 -- Concept  
 Wednesday – 8.26 – Course Intro, Co-Creation Tools, Project Overview & Skills Assessment  
-HW: Read – [Humanity’s Critical Path: From Weaponry to Livingry, Buckminister Fuller] (http://www.designsciencelab.com/resources/HumanitysPath_BF.pdf) 
+HW: Read – [Humanity’s Critical Path: From Weaponry to Livingry, Buckminister Fuller(http://www.designsciencelab.com/resources/HumanitysPath_BF.pdf) 
 
 Week 2 – Concept 
 Monday – 8.31 – Team Formation & Speculative Design Workshop (Futurist Writer’s Room)
 Wednesday – 9.2 – Concept Document & Pitching
-HW: Read – [Speculative Everything, Anthony Dunne & Fiona Raby] (https://drive.google.com/file/d/1T8LxsyRBtcaX8p33EKr5c4ouyr5Nw6mQ/view?usp=sharing)
+HW: Read – [Speculative Everything, Anthony Dunne & Fiona Raby](https://drive.google.com/file/d/1T8LxsyRBtcaX8p33EKr5c4ouyr5Nw6mQ/view?usp=sharing)
 
 Week 3 – Concept
-Monday – 9.7 (NO CLASS)
+Monday – 9.7 (NO CLASS)  
 Wednesday – 9.9 – World Building Document
 HW: Read – [Making a New Reality, Kamal Sinclair] (https://makinganewreality.org/prelude-making-a-new-reality-f78634d2c7ea) 
 DUE: Finalize World Building Document
 
 Week 4 – Concept
 Monday – 9.14 – Game Design Document
-Wednesday – 9.16 – Game Design Document
-HW: Read – Guild of Future Architects – [20 Decades of 2020 (Pick one story)] (https://medium.com/guild-of-future-architects/20-decades/home) 
+Wednesday – 9.16 – Game Design Document  
+HW: Read – Guild of Future Architects – [20 Decades of 2020 (Pick one story)](https://medium.com/guild-of-future-architects/20-decades/home) 
 DUE: Finalize Game Design Document
 
-Week 5 – Design
-Monday – 9.21 – Story Development – Narrative Design
-Wednesday – 9.23 – Story Development – Narrative Design
-HW: Watch – [Writing & Narrative Design: A Relationship] (https://www.youtube.com/watch?v=8FgBctI5ulU)
+Week 5 – Design  
+Monday – 9.21 – Story Development – Narrative Design  
+Wednesday – 9.23 – Story Development – Narrative Design  
+HW: Watch – [Writing & Narrative Design: A Relationship] (https://www.youtube.com/watch?v=8FgBctI5ulU)  
 DUE: Finalize Script
 
-Week 6 – Design
-Tuesday – 9.29 – Game Mechanics
-Wednesday – 9.30 – Game Mechanics
-HW: Watch – [Forgiveness Mechanics: Reading Minds for Responsive Game Play] (https://www.youtube.com/watch?v=HCnZhs-92j0)
+Week 6 – Design  
+Tuesday – 9.29 – Game Mechanics  
+Wednesday – 9.30 – Game Mechanics  
+HW: Watch – [Forgiveness Mechanics: Reading Minds for Responsive Game Play] (https://www.youtube.com/watch?v=HCnZhs-92j0)  
 DUE: Core Loop Schematic & Paper Prototype
 
-Week 7 – Design
-Monday – 10.5 – Asset Creation
-Wednesday – 10.7 – Asset Creation
+Week 7 – Design  
+Monday – 10.5 – Asset Creation  
+Wednesday – 10.7 – Asset Creation  
 HW: Watch – 3D Modeling – Maya/Blender Demo 
 
-Week 8 – Design
-Monday – 10.12 (NO CLASS)
-Wednesday – 10.14 (MONDAY SCHEDULE) – Asset Creation
-HW: Watch – 3D Modeling – Texture/Shaders Quixel Demo 
+Week 8 – Design  
+Monday – 10.12 (NO CLASS)  
+Wednesday – 10.14 (MONDAY SCHEDULE) – Asset Creation  
+HW: Watch – 3D Modeling – Texture/Shaders Quixel Demo   
 DUE: Assets (2D, 3D, SFX, Music)
 
-Week 9 – Design
-Monday – 10.19 – Importing Assets
-Wednesday – 10.21 – Environmental Design
+Week 9 – Design  
+Monday – 10.19 – Importing Assets  
+Wednesday – 10.21 – Environmental Design  
 HW: Watch – Level Design – Unreal Demo
 
-Week 10 – Design
-Monday – 10.26 – Environmental Design
-Wednesday – 10.28 – Sound Design
-HW: Watch – 3D Audio Demo
+Week 10 – Design  
+Monday – 10.26 – Environmental Design  
+Wednesday – 10.28 – Sound Design  
+HW: Watch – 3D Audio Demo  
 
-[ONE-ON-ONE MTGS – MID-TERM GRADES] **
+**[ONE-ON-ONE MTGS – MID-TERM GRADES]**  
 
-Week 11 – Development
-Monday – 11.2 – Development
-Wednesday – 11.4 – Development
+Week 11 – Development  
+Monday – 11.2 – Development  
+Wednesday – 11.4 – Development  
 HW: Watch – Visual Scripting – Basic Interactions - Blueprints Demo
 
-Week 12 – Development
-Monday – 11.9 – Development
-Wednesday – 11.11 – Development
+Week 12 – Development  
+Monday – 11.9 – Development  
+Wednesday – 11.11 – Development  
 HW: Watch – MoCap –  Retargeting Animations Demo
 
-Week 13 – Development
-Monday – 11.16 – Development - TBD
-Wednesday – 11.18 – Development - TBD
+Week 13 – Development  
+Monday – 11.16 – Development - TBD  
+Wednesday – 11.18 – Development - TBD  
 HW: Watch – Visual Scripting – Perceptive AI - Blueprints Demo
 
-Week 14 – Development
-Monday – 11.23 – Development 
-Wednesday – 11.25 [NO CLASS, FRIDAY SCHEDULE]
+Week 14 – Development  
+Monday – 11.23 – Development  
+Wednesday – 11.25 [NO CLASS, FRIDAY SCHEDULE]  
 HW: Watch – VFX – Niagara Demo
 
-Week 15 – Development
-Monday – 11.30 – Development - TBD
+Week 15 – Development  
+Monday – 11.30 – Development - TBD  
 Wednesday – 12.2 – Development - TBD
 
-Week 16 – Development
-Monday – 12.7 – Launch - Testing & Debugging
+Week 16 – Development  
+Monday – 12.7 – Launch - Testing & Debugging  
 Wednesday – 12.9 – Launch - Testing & Debugging
 
-Week 17 – FINAL PLAYTESTING & CRITIQUE
-Monday – 12.14 – Launch – Porting & Deploying
+Week 17 – FINAL PLAYTESTING & CRITIQUE  
+Monday – 12.14 – Launch – Porting & Deploying  
 Wednesday – 12.16 – Launch – Playtesting
 
