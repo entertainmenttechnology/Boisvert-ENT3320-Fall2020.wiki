@@ -68,8 +68,8 @@ By signing up for this class, you are making a commitment to fully participate, 
 * **Back up work** regularly.  
 * **Arrive on time**, ready to participate and contribute.
 * **Present work-in-progress** to your peers for feedback.  
-* Reach out to students and your instructor with questions.  
-* Push creatively and technically. Stay open and curious!
+* **Reach out** to students and your instructor with questions.  
+* **Push creatively and technically**. Stay open and curious!
 
 ## Communication:
 * To contact your instructor with a brief, private question or message,
@@ -84,11 +84,11 @@ appointment for office hours.
 * If you have a tech support question, post in the #techsupport channel or DM our CLT for assistance.
 
 ## Participation Policy:
-* We will meet on Zoom at the start of each class. Check Slack for the meeting link and password in #zoom channel.  
-* As our work is interdependent, it is critical for everyone to be fully present, participating, and engaging in the course.  
-* If absent from class, this will impact other students and lab activities. If you will be late or absent, DM your instructor via Slack ASAP. 
-* Absences may be excused in the following cases: illness, religious observance with advanced notice, and on a case-by-case basis for other critical events and extenuating circumstances.  
-* In the case of an absence, check your Trello assignments, your team’s slack channel, and contact a teammate to catch up on what you missed. Contact the instructor if you have additional questions.
+* We will **meet on Zoom** at the start of each class. Check Slack for the meeting link and password in #zoom channel.  
+* As our **work is interdependent**, it is critical for everyone to be fully present, participating, and engaging in the course.  
+* If absent from class, this will impact other students and lab activities. If you will be late or absent, **DM your instructor via Slack ASAP**. 
+* **Absences may be excused** in the following cases: illness, religious observance with advanced notice, and on a case-by-case basis for other critical events and extenuating circumstances.  
+* In the case of an absence, **check your Trello assignments, your team’s slack channel, and contact a teammate** to catch up on what you missed. Contact the instructor if you have additional questions.
 
 ## Course Grading:  
 Your ability to learn, recreate & trouble shoot each phase of the pipeline will determine your teams’ grade.
@@ -167,8 +167,7 @@ Week 4 – Concept
 Monday – 9.14 – Game Design Document  
 Wednesday – 9.16 – Game Design Document  
 HW: Read – Guild of Future Architects – [20 Decades of 2020 (Pick one story)](https://medium.com/guild-of-future-architects/20-decades/home) 
- 
-DUE: Finalize Game Design Document
+ DUE: Finalize Game Design Document
 
 Week 5 – Design  
 Monday – 9.21 – Story Development – Narrative Design  
