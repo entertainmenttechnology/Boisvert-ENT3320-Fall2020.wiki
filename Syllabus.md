@@ -40,31 +40,34 @@ By the end of the course students will be able to:
 
 ## Course Materials:  
 Computer with internet access, webcam, microphone (and ideally headphones)  
-Zoom: https://us02web.zoom.us/j/5822502559?pwd=UFpscUlQODZFZmZ6ekdMaHJSSlZXQT09  
-Slack (communication): ent3320ol60fa2020.slack.com  
-GitHub (code): https://github.com/entertainmenttechnology/Boisvert-ENT3320-Fall2020  
-Google Drive (assets):  https://drive.google.com/drive/folders/1276hd8A47B1yaMxG1A3oco3ga7HVFdg-?usp=sharing  
-Trello (project management): https://trello.com/ent3320_ol60_techproduction  
-Unreal Engine 4.25 (Creator’s License): https://www.unrealengine.com/en-US/blog/unreal-engine-4-25-released  
-Maya (educational version): https://www.autodesk.com/education/edu-software/overview?sorting=featured&page=1  
-Blender: https://www.blender.org/  
-Quixel: https://quixel.com/  
-Houdini (Apprentice): https://www.sidefx.com/buy/#houdini0  
-TouchDesigner: https://derivative.ca/download  
-Scrivener: https://www.literatureandlatte.com/scrivener/overview  
-Miro account: https://miro.com/app  
-Itch.io: https://itch.io/  
-Flash drive & other portable drives or Dropbox/Google Drive account to back up files  
-Readings (will be supplied for you as downloadable PDFs or links)  
-Sketch Book
+* [Zoom](https://us02web.zoom.us/j/5822502559?pwd=UFpscUlQODZFZmZ6ekdMaHJSSlZXQT09)  
+* [Slack (communication)](ent3320ol60fa2020.slack.com)  
+* [GitHub (code)](https://github.com/entertainmenttechnology/Boisvert-ENT3320-Fall2020)  
+* [Google Drive (assets)](https://drive.google.com/drive/folders/1276hd8A47B1yaMxG1A3oco3ga7HVFdg-?usp=sharing)  
+* [Trello (project management)](https://trello.com/ent3320_ol60_techproduction)  
+* [Unreal Engine 4.25 (Creator’s License)](https://www.unrealengine.com/en-US/blog/unreal-engine-4-25-released)  
+* [Maya (educational version)](https://www.autodesk.com/education/edu-software/overview?sorting=featured&page=1)  
+* [Blender](https://www.blender.org/)  
+* [Quixel](https://quixel.com/)  
+* [Houdini]((Apprentice): https://www.sidefx.com/buy/#houdini0)  
+* [TouchDesigner](https://derivative.ca/download)  
+* [Scrivener](https://www.literatureandlatte.com/scrivener/overview)  
+* [Miro account](https://miro.com/app)  
+* [Itch.io](https://itch.io/)  
+* Flash drive & other portable drives or Dropbox/Google Drive account to back up files  
+* Readings (will be supplied for you as downloadable PDFs or links)  
+* Sketch Book
 
 ## Expectations:  
 By signing up for this class, you are making a commitment to fully participate, support your classmates as best you can, and do your part in creating a positive online working environment. For our course to run smoothly, everyone must:
 
+* Spend at least 2-4 additional hours a week (outside of class) on production & demos.
 * Check Slack regularly for group and private messages.  
-* Check project GitHub repo regularly for posted tasks and assignments.  
+* Check project GitHub repo regularly for posted tasks and assignments.
+* Update weekly project milestones to Trello.  
 * Back up work regularly.  
-* Arrive on time, ready to participate and contribute.  
+* Arrive on time, ready to participate and contribute.
+* Present in progress work to your peers for feedback.  
 * Reach out to students and your instructor with questions.  
 * Push creatively and technically. Stay open and curious!
 
@@ -87,7 +90,8 @@ appointment for office hours.
 * Absences may be excused in the following cases: illness, religious observance with advanced notice, and on a case-by-case basis for other critical events and extenuating circumstances.  
 * In the case of an absence, check your Trello assignments, your team’s slack channel, and contact a teammate to catch up on what you missed. Contact the instructor if you have additional questions.
 
-## Course Grading:
+## Course Grading:  
+Your ability to learn, recreate & trouble shoot each phase of the pipeline will determine your teams’ grade.
 
 Participation (aka Work Ethic): 20%  
 Final Project: 80%
