@@ -5,7 +5,7 @@ Department of Entertainment Technology
 New York City College of Technology  
 Fall 2020  
 
-##Course Information:
+## Course Information:
 
 Monday & Wednesdays 6-8:30 pm, Cyberspace
 Professor: Heidi Boisvert
@@ -15,7 +15,7 @@ Class & Office Location:
 Zoom: https://us02web.zoom.us/j/5822502559?pwd=UFpscUlQODZFZmZ6ekdMaHJSSlZXQT09
 Slack: ent3320ol60fa2020.slack.com
  
-##Course Description:
+## Course Description:
 This course provides an opportunity for students to apply the skills they've acquired in the course of pursuing their degree to a collaboratively implemented project. We will work together to design and develop a beta-version of Circle of Salt, a mixed-reality sci fi comic book and game. Students will employ speculative design and world building to co-create an immersive experience that rewrites an alternative history &/or envisions an entirely new future state. Students will learn the foundations of the Unreal Engine, motion capture pipeline, procedural assets development, and real-time visual and sound effects. We will also explore how we can use game engines as a control system for live performance. Students will be broken into teams consistent with indie studios and follow an industry standard greenlight process: concept, design, development & launch. Students will share a playable version on Itch.io.
 
 Prerequisites: MTEC 2210 or 2120
