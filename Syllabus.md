@@ -61,12 +61,12 @@ Sketch Book
 ## Expectations:  
 By signing up for this class, you are making a commitment to fully participate, support your classmates as best you can, and do your part in creating a positive online working environment. For our course to run smoothly, everyone must:
 
-•	Check Slack regularly for group and private messages.
-•	Check project GitHub repo regularly for posted tasks and assignments.
-•	Back up work regularly.
-•	Arrive on time, ready to participate and contribute.
-•	Reach out to students and your instructor with questions. 
-•	Push creatively and technically. Stay open and curious!
+* Check Slack regularly for group and private messages.  
+* Check project GitHub repo regularly for posted tasks and assignments.  
+* Back up work regularly.  
+* Arrive on time, ready to participate and contribute.  
+* Reach out to students and your instructor with questions.  
+* Push creatively and technically. Stay open and curious!
 
 ## Communication:
 •	To contact your instructor with a brief, private question or message,
