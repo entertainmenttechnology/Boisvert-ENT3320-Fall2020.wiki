@@ -1,16 +1,18 @@
 Our project Circle of Salt is seeking the following positions.
 
-## Narrative Designer
+## Design Manager
 
-## Game Designer
+## Story Manager
 
-## Level Designer
+## Tech Manager
 
-## Character Designer
+## Creative Manager
 
-## 3D Modeller
+## Audio Manager
 
 ## Project Manager
 
-## Sound Designer
+## Marketing Manager
+
+
 
