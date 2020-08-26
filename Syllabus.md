@@ -16,49 +16,49 @@ Zoom: https://us02web.zoom.us/j/5822502559?pwd=UFpscUlQODZFZmZ6ekdMaHJSSlZXQT09
 Slack: ent3320ol60fa2020.slack.com
  
 ## Course Description:
-This course provides an opportunity for students to apply the skills they've acquired in the course of pursuing their degree to a collaboratively implemented project. We will work together to design and develop a beta-version of Circle of Salt, a mixed-reality sci fi comic book and game. Students will employ speculative design and world building to co-create an immersive experience that rewrites an alternative history &/or envisions an entirely new future state. Students will learn the foundations of the Unreal Engine, motion capture pipeline, procedural assets development, and real-time visual and sound effects. We will also explore how we can use game engines as a control system for live performance. Students will be broken into teams consistent with indie studios and follow an industry standard greenlight process: concept, design, development & launch. Students will share a playable version on Itch.io.
+This course provides an opportunity for students to apply the skills they've acquired in the course of pursuing their degree to a collaboratively implemented project. We will work together to design and develop a beta-version of _Circle of Salt_, a mixed-reality sci fi comic book and game. Students will employ speculative design and world building to co-create an immersive experience that rewrites an alternative history &/or envisions an entirely new future state. Students will learn the foundations of the Unreal Engine, motion capture pipeline, procedural assets development, and real-time visual and sound effects. We will also explore how we can use game engines as a control system for live performance. Students will be broken into teams consistent with indie studios and follow an industry standard greenlight process: concept, design, development & launch. Students will share a playable version on Itch.io.  
 
 Prerequisites: MTEC 2210 or 2120
 
-## Course Goals:
-To give students an introduction to:
-– game engines, 3D modeling software, motion capture techniques
-– the game design & development pipeline for immersive experiences and live performance
-– leading and supporting team members with different skills and backgrounds in a collaborative work process.
-– breaking down an iterative research and development process into manageable goals and task.
-– conducting technical research and self-directed troubleshooting.
+## Course Goals:  
+To give students an introduction to:  
+– game engines, 3D modeling software, motion capture techniques  
+– the game design & development pipeline for immersive experiences and live performance  
+– leading and supporting team members with different skills and backgrounds in a collaborative work process.  
+– breaking down an iterative research and development process into manageable goals and task.  
+– conducting technical research and self-directed troubleshooting.  
 – organizing and presenting research and work-in-progress through technical demos, written reports and prototypes.
 
-## Learning Outcomes:
-By the end of the course students will be able to:
-– learn the correct terminology for the technical and design aspects of game-based, immersive experiences.
-– understand and implement the tech pipeline for the iterative game design & development process.
-– explore different methods of interdisciplinary collaboration as part of a team.
-– understand and employ different troubleshooting techniques to solve design challenges. 
-– develop critical thinking skills related to the analysis of games, play & narrative strategy.
+## Learning Outcomes:  
+By the end of the course students will be able to:  
+– learn the correct terminology for the technical and design aspects of game-based, immersive experiences.  
+– understand and implement the tech pipeline for the iterative game design & development process.  
+– explore different methods of interdisciplinary collaboration as part of a team.  
+– understand and employ different troubleshooting techniques to solve design challenges.   
+– develop critical thinking skills related to the analysis of games, play & narrative strategy.  
 – clearly communicate ideas using contemporary methods and critique work of their peers—discuss the evolving technologies and innovative approaches used by professionals working with the game and experiential design industries.
 
-## Course Materials:
-Computer with internet access, webcam, microphone (and ideally headphones)
-Zoom: https://us02web.zoom.us/j/5822502559?pwd=UFpscUlQODZFZmZ6ekdMaHJSSlZXQT09 
-Slack (communication): ent3320ol60fa2020.slack.com
-GitHub (code): https://github.com/entertainmenttechnology/Boisvert-ENT3320-Fall2020
-Google Drive (assets):  https://drive.google.com/drive/folders/1276hd8A47B1yaMxG1A3oco3ga7HVFdg-?usp=sharing
-Trello (project management): https://trello.com/ent3320_ol60_techproduction
-Unreal Engine 4.25 (Creator’s License): https://www.unrealengine.com/en-US/blog/unreal-engine-4-25-released
-Maya (educational version): https://www.autodesk.com/education/edu-software/overview?sorting=featured&page=1 
-Blender: https://www.blender.org/
-Quixel: https://quixel.com/
-Houdini (Apprentice): https://www.sidefx.com/buy/#houdini0
-TouchDesigner: https://derivative.ca/download
-Scrivener: https://www.literatureandlatte.com/scrivener/overview
-Miro account: https://miro.com/app
-Itch.io: https://itch.io/
-Flash drive & other portable drives or Dropbox/Google Drive account to back up files
-Readings (will be supplied for you as downloadable PDFs or links)
+## Course Materials:  
+Computer with internet access, webcam, microphone (and ideally headphones)  
+Zoom: https://us02web.zoom.us/j/5822502559?pwd=UFpscUlQODZFZmZ6ekdMaHJSSlZXQT09  
+Slack (communication): ent3320ol60fa2020.slack.com  
+GitHub (code): https://github.com/entertainmenttechnology/Boisvert-ENT3320-Fall2020  
+Google Drive (assets):  https://drive.google.com/drive/folders/1276hd8A47B1yaMxG1A3oco3ga7HVFdg-?usp=sharing  
+Trello (project management): https://trello.com/ent3320_ol60_techproduction  
+Unreal Engine 4.25 (Creator’s License): https://www.unrealengine.com/en-US/blog/unreal-engine-4-25-released  
+Maya (educational version): https://www.autodesk.com/education/edu-software/overview?sorting=featured&page=1  
+Blender: https://www.blender.org/  
+Quixel: https://quixel.com/  
+Houdini (Apprentice): https://www.sidefx.com/buy/#houdini0  
+TouchDesigner: https://derivative.ca/download  
+Scrivener: https://www.literatureandlatte.com/scrivener/overview  
+Miro account: https://miro.com/app  
+Itch.io: https://itch.io/  
+Flash drive & other portable drives or Dropbox/Google Drive account to back up files  
+Readings (will be supplied for you as downloadable PDFs or links)  
 Sketch Book
 
-## Expectations:
+## Expectations:  
 By signing up for this class, you are making a commitment to fully participate, support your classmates as best you can, and do your part in creating a positive online working environment. For our course to run smoothly, everyone must:
 
 •	Check Slack regularly for group and private messages.
