@@ -69,53 +69,51 @@ By signing up for this class, you are making a commitment to fully participate, 
 * Push creatively and technically. Stay open and curious!
 
 ## Communication:
-•	To contact your instructor with a brief, private question or message,
-send a DM (Direct Message) through Slack.
-•	If you have a question that may be relevant to the group (about
+* To contact your instructor with a brief, private question or message,
+send a DM (Direct Message) through Slack.  
+* If you have a question that may be relevant to the group (about
 homework, etc.), post in the #general channel on Slack for all to see and
-comment on.
-•	Use Slack for easy communications with your team members as well—you
-can DM individuals or selected groups.
-•	To discuss a longer matter with your instructor, DM to set up an
-appointment for office hours.
-•	If you have a tech support question, post in the #techsupport channel or DM our CLT for assistance.
+comment on.  
+* Use Slack for easy communications with your team members as well—you
+can DM individuals or selected groups.  
+* To discuss a longer matter with your instructor, DM to set up an
+appointment for office hours.  
+* If you have a tech support question, post in the #techsupport channel or DM our CLT for assistance.
 
 ## Participation Policy:
-•	We will meet on Zoom at the start of each class. Check Slack for the meeting link and password in #zoom channel.
-•	As our work is interdependent, it is critical for everyone to be fully present, participating, and engaging in the course.
-•	If absent from class, this will impact other students and lab activities. If you will be late or absent, DM your instructor via Slack ASAP.
-•	Absences may be excused in the following cases: illness, religious observance with advanced notice, and on a case-by-case basis for other critical events and extenuating circumstances.
-•	In the case of an absence, check your Trello assignments, your team’s slack channel, and contact a teammate to catch up on what you missed. Contact the instructor if you have additional questions.
+* We will meet on Zoom at the start of each class. Check Slack for the meeting link and password in #zoom channel.  
+* As our work is interdependent, it is critical for everyone to be fully present, participating, and engaging in the course.  
+* If absent from class, this will impact other students and lab activities. If you will be late or absent, DM your instructor via Slack ASAP. 
+* Absences may be excused in the following cases: illness, religious observance with advanced notice, and on a case-by-case basis for other critical events and extenuating circumstances.  
+* In the case of an absence, check your Trello assignments, your team’s slack channel, and contact a teammate to catch up on what you missed. Contact the instructor if you have additional questions.
 
 ## Course Grading:
 
-Participation (aka Work Ethic): 20%
+Participation (aka Work Ethic): 20%  
 Final Project: 80%
 - Concept: 20%
 - Design: 20%
 - Development: 20%
 - Launch: 20%
 
-Participation will be graded out of 3 points:
-3 = full participation: fully present, on task, and supportive of classmates throughout the class session.
-2 = partial participation: late arrival or early departure, on task for some of the time.
-1 = minimal participation: absent from co-creation studio for more than 30 minutes, minimally on task.
-0 = no participation.
+Participation will be graded out of 3 points:  
+3 = full participation: fully present, on task, and supportive of classmates throughout the class session.  
+2 = partial participation: late arrival or early departure, on task for some of the time.  
+1 = minimal participation: absent from co-creation studio for more than 30 minutes, minimally on task.  
+0 = no participation.  
 
 Final projects will be graded on a standard A-F scale, according to criteria detailed in grading rubric.
 
 ## Academic Integrity Policy:
 Students and all others who work with information, ideas, texts, images, music, inventions, and other intellectual property owe their audience and sources accuracy and honesty in using, crediting, and citing sources. As a community of intellectual and professional workers, the College recognizes its responsibility for providing instruction in information literacy and academic integrity, offering models of good practice, and responding vigilantly and appropriately to infractions of academic integrity. Accordingly, academic dishonesty is prohibited in The City University of New York and at New York City College of Technology and is punishable by penalties, including failing grades, suspension, and expulsion. The complete text of the College policy on Academic Integrity may be found in the catalog.
 
-Instructor Note: Code borrowed from another source at more than four lines in length must be attributed as a //comment within the code itself. If you are unsure of whether or not your work may constitute plagiarism, please check with your instructor before submitting.
+_Instructor Note: Code borrowed from another source at more than four lines in length must be attributed as a //comment within the code itself. If you are unsure of whether or not your work may constitute plagiarism, please check with your instructor before submitting._
 
 ## Course Accommodations for Students with Disabilities:
 In order to receive disability-related academic accommodations students must first be registered with the Student Support Services Program (SSSP). Students who have a documented disability or suspect they may have a disability are invited to set up an appointment with Ms. Linda Buist, the program manager of SSSP (Phone: 718–260–5143, e-mail: lbuist@citytech.cuny.edu). If you have already registered with SSSP, please provide your professor with the course accommodation form and discuss your specific accommodation with him/her.
 
 ## A Note on City Tech’s Counseling Services:
-The Counseling Services Center supports the educational, emotional and career development of City Tech students by providing opportunities for skill development,
-counseling and referrals that address obstacles to success. The Center is currently available to students remotely. For questions and appointments, contact the
-Center at counseling@citytech.cuny.edu or 718-260-5030.
+The Counseling Services Center supports the educational, emotional and career development of City Tech students by providing opportunities for skill development, counseling and referrals that address obstacles to success. The Center is currently available to students remotely. For questions and appointments, contact the Center at counseling@citytech.cuny.edu or 718-260-5030.
 
 ## Inclusivity:
 Part I. Name + Pronoun Usage
@@ -132,12 +130,12 @@ course for you personally, or for other students or student groups. Feel free to
 via email or Slack at any time about any issues concerning you or with any such ideas.
 
 ## Industry Essentials:
-Kill Screen: https://killscreen.com/
-Kotaku: https://kotaku.com/
-Gamasutra: http://www.gamasutra.com/
-GDC: http://www.gdcvault.com/
-Games for Change: http://www.gamesforchange.org/
-IndieCade: http://www.indiecade.com/
+Kill Screen: https://killscreen.com/  
+Kotaku: https://kotaku.com/  
+Gamasutra: http://www.gamasutra.com/  
+GDC: http://www.gdcvault.com/  
+Games for Change: http://www.gamesforchange.org/  
+IndieCade: http://www.indiecade.com/  
 E3: https://live.e3expo.com/
 
 ## Course Structure:
@@ -145,37 +143,37 @@ The class will run like an indie game studio and while it will be broken into fo
 
 ## Course Schedule:
 
-Week 1 -- Concept
-Wednesday – 8.26 – Course Intro, Co-Creation Tools, Project Overview & Skills Assessment 
-HW: Read – Humanity’s Critical Path: From Weaponry to Livingry, Buckminister Fuller 
+Week 1 -- Concept  
+Wednesday – 8.26 – Course Intro, Co-Creation Tools, Project Overview & Skills Assessment  
+HW: Read – [Humanity’s Critical Path: From Weaponry to Livingry, Buckminister Fuller] (http://www.designsciencelab.com/resources/HumanitysPath_BF.pdf) 
 
 Week 2 – Concept 
 Monday – 8.31 – Team Formation & Speculative Design Workshop (Futurist Writer’s Room)
 Wednesday – 9.2 – Concept Document & Pitching
-HW: Read – Speculative Everything, Anthony Dunne & Fiona Raby
+HW: Read – [Speculative Everything, Anthony Dunne & Fiona Raby] (https://drive.google.com/file/d/1T8LxsyRBtcaX8p33EKr5c4ouyr5Nw6mQ/view?usp=sharing)
 
 Week 3 – Concept
 Monday – 9.7 (NO CLASS)
 Wednesday – 9.9 – World Building Document
-HW: Read – Making a New Reality, Kamal Sinclair 
+HW: Read – [Making a New Reality, Kamal Sinclair] (https://makinganewreality.org/prelude-making-a-new-reality-f78634d2c7ea) 
 DUE: Finalize World Building Document
 
 Week 4 – Concept
 Monday – 9.14 – Game Design Document
 Wednesday – 9.16 – Game Design Document
-HW: Read – Guild of Future Architects – 20 Decades of 2020 (Pick one story) 
+HW: Read – Guild of Future Architects – [20 Decades of 2020 (Pick one story)] (https://medium.com/guild-of-future-architects/20-decades/home) 
 DUE: Finalize Game Design Document
 
 Week 5 – Design
 Monday – 9.21 – Story Development – Narrative Design
 Wednesday – 9.23 – Story Development – Narrative Design
-HW: Watch – Writing & Narrative Design: A Relationship
+HW: Watch – [Writing & Narrative Design: A Relationship] (https://www.youtube.com/watch?v=8FgBctI5ulU)
 DUE: Finalize Script
 
 Week 6 – Design
 Tuesday – 9.29 – Game Mechanics
 Wednesday – 9.30 – Game Mechanics
-HW: Watch – Forgiveness Mechanics: Reading Minds for Responsive Game Play
+HW: Watch – [Forgiveness Mechanics: Reading Minds for Responsive Game Play] (https://www.youtube.com/watch?v=HCnZhs-92j0)
 DUE: Core Loop Schematic & Paper Prototype
 
 Week 7 – Design
