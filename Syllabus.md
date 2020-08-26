@@ -95,11 +95,11 @@ Your ability to learn, recreate & trouble shoot each phase of the pipeline will 
 
 Each individual will be assigned letter grades of A (90-100), B (80-89), C (70-79), D (60-69), or F (0-59) based on a 100 point scale, based on their performance within their team with the following criteria and weights for assessment:  
 
-* Participation (20%): Was the team member fully participating and engaged during lab sessions, with focused work and active support of the team?  
-* Deliverables (30%): Were assigned tasks successfully completed and submitted on time? Are the deliverables clear, organized, proofread, and of professional standards?  
-* Presentation (30%): Was the presentation to the team well-prepared, informative, easy to follow, and of professional standards 
- * Troubleshooting (10%): If running into challenges, what steps did the team member take to figure out a way forward?  
-* Communication (10%): Did the team member clearly communicate with the team and professor, if substantial questions or difficulties arose, in advance of due dates?
+* **Participation (20%)**: Was the team member fully participating and engaged during lab sessions, with focused work and active support of the team?  
+* **Deliverables (30%)**: Were assigned tasks successfully completed and submitted on time? Are the deliverables clear, organized, proofread, and of professional standards?  
+* **Presentation (30%)**: Was the presentation to the team well-prepared, informative, easy to follow, and of professional standards 
+ * **Troubleshooting (10%)**: If running into challenges, what steps did the team member take to figure out a way forward?  
+* **Communication (10%)**: Did the team member clearly communicate with the team and professor, if substantial questions or difficulties arose, in advance of due dates?
 
 **Late policy**: Every effort must be made to turn deliverables in on time, as it will otherwise put the team and project behind. In certain extenuating circumstances, late deliverables may be accepted up to one week late, for a 10% drop in the R&D letter grade. Presentations, if missed, cannot be made up.
 
