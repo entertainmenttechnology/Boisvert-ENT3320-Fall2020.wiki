@@ -61,13 +61,13 @@ Computer with internet access, webcam, microphone (and ideally headphones)
 ## Expectations:  
 By signing up for this class, you are making a commitment to fully participate, support your classmates as best you can, and do your part in creating a positive online working environment. For our course to run smoothly, everyone must:
 
-* Spend at least 2-4 additional hours a week (outside of class) on production & demos.
-* Check Slack regularly for group and private messages.  
-* Check project GitHub repo regularly for posted tasks and assignments.
-* Update weekly project milestones to Trello.  
-* Back up work regularly.  
-* Arrive on time, ready to participate and contribute.
-* Present in progress work to your peers for feedback.  
+* Spend at least **2-4 additional hours a week** (outside of class) on production & demos.
+* **Check Slack regularly** for group and private messages.  
+* **Check project GitHub repo regularly** for posted tasks and assignments.
+* Update weekly **project milestones to Trello**.  
+* **Back up work** regularly.  
+* **Arrive on time**, ready to participate and contribute.
+* **Present work-in-progress** to your peers for feedback.  
 * Reach out to students and your instructor with questions.  
 * Push creatively and technically. Stay open and curious!
 
