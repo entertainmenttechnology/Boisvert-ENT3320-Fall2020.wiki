@@ -7,12 +7,12 @@ Fall 2020
 
 ## Course Information:
 
-Monday & Wednesdays 6-8:30 pm, Cyberspace
-Professor: Heidi Boisvert
-Email: HJBoisvert@citytech.cuny.edu
-Office Hours: Monday & Wednesdays 12-2 pm (or by appointment:  https://calendly.com/hjboisvert/advisement)
-Class & Office Location:
-Zoom: https://us02web.zoom.us/j/5822502559?pwd=UFpscUlQODZFZmZ6ekdMaHJSSlZXQT09
+Monday & Wednesdays 6-8:30 pm, Cyberspace  
+Professor: Heidi Boisvert  
+Email: HJBoisvert@citytech.cuny.edu  
+Office Hours: Monday & Wednesdays 12-2 pm (or by appointment:  https://calendly.com/hjboisvert/advisement)  
+Class & Office Location:  
+Zoom: https://us02web.zoom.us/j/5822502559?pwd=UFpscUlQODZFZmZ6ekdMaHJSSlZXQT09  
 Slack: ent3320ol60fa2020.slack.com
  
 ## Course Description:
