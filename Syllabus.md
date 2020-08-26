@@ -49,7 +49,7 @@ Computer with internet access, webcam, microphone (and ideally headphones)
 * [Maya (educational version)](https://www.autodesk.com/education/edu-software/overview?sorting=featured&page=1)  
 * [Blender](https://www.blender.org/)  
 * [Quixel](https://quixel.com/)  
-* [Houdini](Apprentice)](https://www.sidefx.com/buy/#houdini0)  
+* [Houdini(Apprentice)](https://www.sidefx.com/buy/#houdini0)  
 * [TouchDesigner](https://derivative.ca/download)  
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview)  
 * [Miro account](https://miro.com/app)  
@@ -167,6 +167,7 @@ Week 4 – Concept
 Monday – 9.14 – Game Design Document  
 Wednesday – 9.16 – Game Design Document  
 HW: Read – Guild of Future Architects – [20 Decades of 2020 (Pick one story)](https://medium.com/guild-of-future-architects/20-decades/home) 
+ 
 DUE: Finalize Game Design Document
 
 Week 5 – Design  
