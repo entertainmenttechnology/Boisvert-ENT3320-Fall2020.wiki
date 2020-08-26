@@ -72,16 +72,16 @@ By signing up for this class, you are making a commitment to fully participate, 
 * **Push creatively and technically**. Stay open and curious!
 
 ## Communication:
-* To contact your instructor with a brief, private question or message,
+* To **contact your instructor** with a brief, private question or message,
 send a DM (Direct Message) through Slack.  
 * If you have a question that may be relevant to the group (about
-homework, etc.), post in the #general channel on Slack for all to see and
+homework, etc.), **post in the #general channel on Slack** for all to see and
 comment on.  
 * Use Slack for easy communications with your team members as well—you
-can DM individuals or selected groups.  
-* To discuss a longer matter with your instructor, DM to set up an
-appointment for office hours.  
-* If you have a tech support question, post in the #techsupport channel or DM our CLT for assistance.
+can **DM individuals or selected groups**.  
+* To discuss a longer matter with your instructor, **DM to set up an
+appointment for office hours**.  
+* If you have a **tech support question**, post in the #techsupport channel or DM our CLT for assistance.
 
 ## Participation Policy:
 * We will **meet on Zoom** at the start of each class. Check Slack for the meeting link and password in #zoom channel.  
@@ -122,6 +122,7 @@ The Counseling Services Center supports the educational, emotional and career de
 ## Inclusivity:
 Part I. Name + Pronoun Usage
 This course consists of collaborative work. We must therefore strive to create an atmosphere of inclusion and mutual respect: all students will have their chosen gender pronoun(s) and chosen name recognized. If the class roster does not align with your name, gender, and/or pronouns, please inform the instructor.  
+
 Part II. Inclusivity Statement
 It is my intent that students from all diverse backgrounds and perspectives be well-served by
 this course, that students’ learning needs be addressed both in and out of class, and that the
@@ -166,8 +167,8 @@ DUE: Finalize World Building Document
 Week 4 – Concept  
 Monday – 9.14 – Game Design Document  
 Wednesday – 9.16 – Game Design Document  
-HW: Read – Guild of Future Architects – [20 Decades of 2020 (Pick one story)](https://medium.com/guild-of-future-architects/20-decades/home) 
- DUE: Finalize Game Design Document
+HW: Read – Guild of Future Architects – [20 Decades of 2020](https://medium.com/guild-of-future-architects/20-decades/home)  
+DUE: Finalize Game Design Document
 
 Week 5 – Design  
 Monday – 9.21 – Story Development – Narrative Design  
