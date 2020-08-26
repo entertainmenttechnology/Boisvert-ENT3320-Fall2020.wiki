@@ -91,22 +91,17 @@ appointment for office hours**.
 * In the case of an absence, **check your Trello assignments, your team’s slack channel, and contact a teammate** to catch up on what you missed. Contact the instructor if you have additional questions.
 
 ## Course Grading:  
-Your ability to learn, recreate & trouble shoot each phase of the pipeline will determine your teams’ grade.
+Your ability to learn, recreate & trouble shoot each phase of the pipeline will determine your teams’ grade.  
 
-Participation (aka Work Ethic): 20%  
-Final Project: 80%
-- Concept: 20%
-- Design: 20%
-- Development: 20%
-- Launch: 20%
+Each individual will be assigned letter grades of A (90-100), B (80-89), C (70-79), D (60-69), or F (0-59) based on a 100 point scale, based on their performance within their team with the following criteria and weights for assessment:  
 
-Participation will be graded out of 3 points:  
-3 = full participation: fully present, on task, and supportive of classmates throughout the class session.  
-2 = partial participation: late arrival or early departure, on task for some of the time.  
-1 = minimal participation: absent from co-creation studio for more than 30 minutes, minimally on task.  
-0 = no participation.  
+* Participation (20%): Was the team member fully participating and engaged during lab sessions, with focused work and active support of the team?  
+* Deliverables (30%): Were assigned tasks successfully completed and submitted on time? Are the deliverables clear, organized, proofread, and of professional standards?  
+* Presentation (30%): Was the presentation to the team well-prepared, informative, easy to follow, and of professional standards 
+ * Troubleshooting (10%): If running into challenges, what steps did the team member take to figure out a way forward?  
+* Communication (10%): Did the team member clearly communicate with the team and professor, if substantial questions or difficulties arose, in advance of due dates?
 
-Final projects will be graded on a standard A-F scale, according to criteria detailed in grading rubric.
+**Late policy**: Every effort must be made to turn deliverables in on time, as it will otherwise put the team and project behind. In certain extenuating circumstances, late deliverables may be accepted up to one week late, for a 10% drop in the R&D letter grade. Presentations, if missed, cannot be made up.
 
 ## Academic Integrity Policy:
 Students and all others who work with information, ideas, texts, images, music, inventions, and other intellectual property owe their audience and sources accuracy and honesty in using, crediting, and citing sources. As a community of intellectual and professional workers, the College recognizes its responsibility for providing instruction in information literacy and academic integrity, offering models of good practice, and responding vigilantly and appropriately to infractions of academic integrity. Accordingly, academic dishonesty is prohibited in The City University of New York and at New York City College of Technology and is punishable by penalties, including failing grades, suspension, and expulsion. The complete text of the College policy on Academic Integrity may be found in the catalog.
