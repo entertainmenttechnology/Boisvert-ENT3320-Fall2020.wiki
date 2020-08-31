@@ -150,17 +150,18 @@ HW: Read – [Humanity’s Critical Path: From Weaponry to Livingry, Buckministe
 
 Week 2 – Concept 
 Monday – 8.31 – Team Formation & Speculative Design Workshop (Futurist Writer’s Room)  
-Wednesday – 9.2 – Concept Document & Pitching  
-HW: Read – [Speculative Everything, Anthony Dunne & Fiona Raby](https://drive.google.com/file/d/1T8LxsyRBtcaX8p33EKr5c4ouyr5Nw6mQ/view?usp=sharing)
+Wednesday – 9.2 – [Concept Document](https://drive.google.com/file/d/17BTi5auMU9gXiQCMMWEWYiIVEa_WQAo1/view?usp=sharing) & Pitching  
+HW: Read – [Speculative Everything, Anthony Dunne & Fiona Raby](https://drive.google.com/file/d/1T8LxsyRBtcaX8p33EKr5c4ouyr5Nw6mQ/view?usp=sharing)  
+DUE: Finalize Concept Document
 
 Week 3 – Concept
 Monday – 9.7 (NO CLASS)  
-Wednesday – 9.9 – World Building Document  
+Wednesday – 9.9 – [World Building](https://drive.google.com/file/d/1pvL0P4JSH_Zy4sTFP1_rhs7av0s_5p-9/view?usp=sharing) Document  
 HW: Read – [Making a New Reality, Kamal Sinclair](https://makinganewreality.org/prelude-making-a-new-reality-f78634d2c7ea)  
 DUE: Finalize World Building Document
 
 Week 4 – Concept  
-Monday – 9.14 – Game Design Document  
+Monday – 9.14 – [Game Design Document](https://drive.google.com/file/d/1QJODIXah8CIKtwScVZ7ugylNTGbT9CV7/view?usp=sharing)  
 Wednesday – 9.16 – Game Design Document  
 HW: Read – Guild of Future Architects – [20 Decades of 2020](https://medium.com/guild-of-future-architects/20-decades/home)  
 DUE: Finalize Game Design Document
