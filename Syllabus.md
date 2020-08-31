@@ -156,7 +156,7 @@ DUE: Finalize Concept Document
 
 Week 3 – Concept
 Monday – 9.7 (NO CLASS)  
-Wednesday – 9.9 – [World Building](https://drive.google.com/file/d/1pvL0P4JSH_Zy4sTFP1_rhs7av0s_5p-9/view?usp=sharing) Document  
+Wednesday – 9.9 – [World Building Document](https://drive.google.com/file/d/1pvL0P4JSH_Zy4sTFP1_rhs7av0s_5p-9/view?usp=sharing)   
 HW: Read – [Making a New Reality, Kamal Sinclair](https://makinganewreality.org/prelude-making-a-new-reality-f78634d2c7ea)  
 DUE: Finalize World Building Document
 
