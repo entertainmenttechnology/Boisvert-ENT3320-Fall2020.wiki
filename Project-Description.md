@@ -12,3 +12,5 @@ Circle of Salt follows the life of Aki Wabanak, a queer, mixed-race teen tech wh
 Disenchanted with the Endellions, Aki turns to the Almanak pressed into her hands by her dying grandmother, which drops her into a secret universe of pre-scientific knowledge that holds the only seed to societal regeneration.
 
 [Script]
+
+[Personalized Biosphere Suit](https://miro.com/app/board/o9J_kuWVvck=/)
