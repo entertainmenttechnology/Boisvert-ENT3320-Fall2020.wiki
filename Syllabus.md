@@ -148,7 +148,7 @@ Week 1 -- Concept
 Wednesday – 8.26 – Course Intro, Co-Creation Tools, Project Overview & Skills Assessment  
 HW: Read – [Humanity’s Critical Path: From Weaponry to Livingry, Buckminister Fuller](http://www.designsciencelab.com/resources/HumanitysPath_BF.pdf) 
 
-Week 2 – Concept 
+Week 2 – Concept  
 Monday – 8.31 – Team Formation & Speculative Design Workshop (Futurist Writer’s Room)  
 HW: Finalize FWR Worksheet & Write a 500-1000 words speculative future synthesizing these discoveries  
 Wednesday – 9.2 – [Concept Document](https://drive.google.com/file/d/17BTi5auMU9gXiQCMMWEWYiIVEa_WQAo1/view?usp=sharing) & Pitching  
