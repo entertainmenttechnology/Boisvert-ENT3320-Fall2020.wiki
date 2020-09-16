@@ -163,7 +163,6 @@ DUE: Finalize World Building Document
 
 Week 4 – Concept  
 Monday – 9.14 – [Game Design Document](https://drive.google.com/file/d/1QJODIXah8CIKtwScVZ7ugylNTGbT9CV7/view?usp=sharing)  
-
 Wednesday – 9.16 – Game Design Document  
 HW: Read – Guild of Future Architects – [20 Decades of 2020](https://medium.com/guild-of-future-architects/20-decades/home)  
 DUE: Finalize Game Design Document
