@@ -97,4 +97,6 @@ Scrivener: https://www.literatureandlatte.com/scrivener/overview
 
 Trello: https://trello.com/b/YmUBvmMK/circle-of-salt
 
+Gantt Charts: https://www.projectmanager.com/gantt-chart
+
 
