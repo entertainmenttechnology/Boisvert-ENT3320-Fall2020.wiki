@@ -99,4 +99,4 @@ Trello: https://trello.com/b/YmUBvmMK/circle-of-salt
 
 Gantt Charts: https://www.projectmanager.com/gantt-chart
 
-
+Notion: https://www.notion.so/ (for note taking & documentation)
