@@ -1,6 +1,6 @@
-## Everyone - Unreal Learning Space:
+## Everyone -   
 
-https://www.unrealengine.com/en-US/onlinelearning-courses
+Unreal Learning Space: https://www.unrealengine.com/en-US/onlinelearning-courses
 
 Introduction to Unreal Environment:
 https://learn.unrealengine.com/course/2436620?r=False&ts=637357997332359984
@@ -19,11 +19,13 @@ What is Level Design: https://www.youtube.com/watch?v=n8t4-a1lmP8
 Intro to Level Design: https://80.lv/articles/introduction-to-level-design-for-games/ & https://www.gamasutra.com/blogs/KadeDunn/20160525/273464/Level_Design_Introduction.php
 
 Kickstart for Developers:
-
 https://learn.unrealengine.com/home/LearningPath/113226?r=False&ts=637357999744189178
 
 Project & File Management:
 https://learn.unrealengine.com/course/2436628?r=False&ts=637358005340924370
+
+Source Control - Set Up for Unreal Projects in Git (4:26 to 21:35)
+https://www.youtube.com/watch?v=faYmvw_Pd-A
 
 AEC Blueprints - Level Design
 https://learn.unrealengine.com/course/2906158?r=False&ts=637358006474329034
@@ -34,11 +36,13 @@ https://learn.unrealengine.com/course/2436634?r=False&ts=637358003972723650
 ## Programming Team 
 
 Kickstart for Developers:
-
 https://learn.unrealengine.com/home/LearningPath/113226?r=False&ts=637357999744189178
 
 Project & File Management:
 https://learn.unrealengine.com/course/2436628?r=False&ts=637358005340924370
+
+Source Control - Set Up for Unreal Projects in Git (4:26 to 21:35)
+https://www.youtube.com/watch?v=faYmvw_Pd-A
 
 Blueprints:
 
