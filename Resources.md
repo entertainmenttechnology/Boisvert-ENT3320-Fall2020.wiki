@@ -123,13 +123,13 @@ Notion: https://www.notion.so/ (for note taking & documentation)
 
 ## Free Assets
 
-Objects:
+Objects:  
 https://poly.google.com/  
 https://www.turbosquid.com/Search/3D-Models/free  
 https://sketchfab.com/  
 https://assetstore.unity.com/
 
-Textures:
+Textures:  
 https://quixel.com/megascans  
 https://texture.ninja/  
 http://www.mayang.com/textures/  
@@ -146,7 +146,7 @@ https://speckyboy.com/30-free-high-resolution-texture-packs/
 http://texturify.com/  
 https://3dtextures.me/
 
-SFX:
+SFX:  
 https://www.soundrangers.com/  
 http://www.sounddogs.com/  
 https://www.freesound.org/browse/  
@@ -160,7 +160,7 @@ http://www.audiomicro.com/free-sound-effects
 http://soundbible.com/free-sound-effects-1.html  
 http://www.hongkiat.com/blog/55-great-websites-to-download-free-sound-effects/
 
-Music:
+Music:  
 www.premiumbeat.com/  
 http://videogamecaster.com/royalty-free-music-and-sounds  
 http://www.dl-sounds.com/royalty-free/category/game-film/video-game/  
@@ -168,7 +168,7 @@ https://machinimasound.com/
 http://soundimage.org/fantasywonder/  
 http://www.playonloop.com/music-loops-category/videogame/
 
-Fonts:
+Fonts:  
 https://www.1001freefonts.com/  
 https://www.dafont.com/  
 https://www.urbanfonts.com/free-fonts.htm
