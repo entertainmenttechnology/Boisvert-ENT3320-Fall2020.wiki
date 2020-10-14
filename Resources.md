@@ -67,15 +67,15 @@ Interface Tour: https://www.youtube.com/watch?v=dbjAnutq1vQ
 Additional Info:
 https://knowledge.autodesk.com/support/maya/learn-explore/caas/CloudHelp/cloudhelp/2019/ENU/Maya-Basics/files/GUID-F4FCE554-1FA5-447A-8835-63EB43D2690B-htm.html
 
-Lesson 1: https://www.youtube.com/watch?v=LJLo6MafPVM
-Lesson 2: https://www.youtube.com/watch?v=a_GbI-au6v4
-Lesson 3: https://www.youtube.com/watch?v=REUu3R0LgOM
-Lesson 4: https://www.youtube.com/watch?v=njC8Z3knaDI
-Lesson 5: https://www.youtube.com/watch?v=fjryp0Sf_KI
-Lesson 6: https://www.youtube.com/watch?v=9gYuQSSxHr4
-Lesson 7: https://www.youtube.com/watch?v=BbeiG1YmmDc
-Lesson 8: https://www.youtube.com/watch?v=0lOZNFOIml0
-Lesson 9: https://www.youtube.com/watch?v=WUcYKMe-rjQ
+Lesson 1: https://www.youtube.com/watch?v=LJLo6MafPVM  
+Lesson 2: https://www.youtube.com/watch?v=a_GbI-au6v4  
+Lesson 3: https://www.youtube.com/watch?v=REUu3R0LgOM  
+Lesson 4: https://www.youtube.com/watch?v=njC8Z3knaDI  
+Lesson 5: https://www.youtube.com/watch?v=fjryp0Sf_KI  
+Lesson 6: https://www.youtube.com/watch?v=9gYuQSSxHr4  
+Lesson 7: https://www.youtube.com/watch?v=BbeiG1YmmDc  
+Lesson 8: https://www.youtube.com/watch?v=0lOZNFOIml0  
+Lesson 9: https://www.youtube.com/watch?v=WUcYKMe-rjQ  
 Lesson 10: https://www.youtube.com/watch?v=abBHJWSlYgM
 
 Unreal & Quixel: https://www.youtube.com/watch?v=KhTPayu_YUs
@@ -124,51 +124,51 @@ Notion: https://www.notion.so/ (for note taking & documentation)
 ## Free Assets
 
 Objects:
-https://poly.google.com/
-https://www.turbosquid.com/Search/3D-Models/free
-https://sketchfab.com/
+https://poly.google.com/  
+https://www.turbosquid.com/Search/3D-Models/free  
+https://sketchfab.com/  
 https://assetstore.unity.com/
 
 Textures:
-https://quixel.com/megascans
-https://texture.ninja/
-http://www.mayang.com/textures/
-http://texturelib.com/
-http://texturer.com/
-https://freestocktextures.com/
-http://www.freepik.com/free-vectors/textures
-http://www.textures.com/
-http://www.textureking.com/
-http://www.texturemate.com/
-http://www.wildtextures.com/
-https://lostandtaken.com/downloads/category/metal/rust/
-https://speckyboy.com/30-free-high-resolution-texture-packs/
-http://texturify.com/
+https://quixel.com/megascans  
+https://texture.ninja/  
+http://www.mayang.com/textures/  
+http://texturelib.com/  
+http://texturer.com/  
+https://freestocktextures.com/  
+http://www.freepik.com/free-vectors/textures  
+http://www.textures.com/  
+http://www.textureking.com/  
+http://www.texturemate.com/  
+http://www.wildtextures.com/  
+https://lostandtaken.com/downloads/category/metal/rust/  
+https://speckyboy.com/30-free-high-resolution-texture-packs/  
+http://texturify.com/  
 https://3dtextures.me/
 
 SFX:
-https://www.soundrangers.com/
-http://www.sounddogs.com/
-https://www.freesound.org/browse/
-https://www.partnersinrhyme.com/pir/PIRsfx.shtml
-https://audiojungle.net/
-https://www.audioblocks.com/
-http://www.freesfx.co.uk/
-http://www.free-sfx.com/
-http://www.zapsplat.com/
-http://www.audiomicro.com/free-sound-effects
-http://soundbible.com/free-sound-effects-1.html
+https://www.soundrangers.com/  
+http://www.sounddogs.com/  
+https://www.freesound.org/browse/  
+https://www.partnersinrhyme.com/pir/PIRsfx.shtml  
+https://audiojungle.net/  
+https://www.audioblocks.com/  
+http://www.freesfx.co.uk/  
+http://www.free-sfx.com/  
+http://www.zapsplat.com/  
+http://www.audiomicro.com/free-sound-effects  
+http://soundbible.com/free-sound-effects-1.html  
 http://www.hongkiat.com/blog/55-great-websites-to-download-free-sound-effects/
 
 Music:
-www.premiumbeat.com/
-http://videogamecaster.com/royalty-free-music-and-sounds
-http://www.dl-sounds.com/royalty-free/category/game-film/video-game/
-https://machinimasound.com/
-http://soundimage.org/fantasywonder/
+www.premiumbeat.com/  
+http://videogamecaster.com/royalty-free-music-and-sounds  
+http://www.dl-sounds.com/royalty-free/category/game-film/video-game/  
+https://machinimasound.com/  
+http://soundimage.org/fantasywonder/  
 http://www.playonloop.com/music-loops-category/videogame/
 
 Fonts:
-https://www.1001freefonts.com/
-https://www.dafont.com/
+https://www.1001freefonts.com/  
+https://www.dafont.com/  
 https://www.urbanfonts.com/free-fonts.htm
