@@ -1,4 +1,4 @@
-## Everyone -   
+## Everyone:   
 
 Unreal Learning Space: https://www.unrealengine.com/en-US/onlinelearning-courses
 
@@ -82,6 +82,15 @@ Unreal & Quixel: https://www.youtube.com/watch?v=KhTPayu_YUs
 
 Photorealism with Quixel: https://learn.unrealengine.com/course/3544467?r=False&ts=637358023989243902
 
+Make Human Basics
+https://www.youtube.com/watch?v=iXyIBL4WQDg
+
+Rigging with Rigify
+https://www.youtube.com/watch?v=SVhOfyziemU
+
+Quick Rig Maya
+https://www.youtube.com/watch?v=c538zkwxgTQ
+
 ## Audio & Sound Engineers
 
 Dynamic Audio:
@@ -95,7 +104,12 @@ https://learn.unrealengine.com/course/3547811?r=False&ts=637358004470868553
 
 ## Narrative Design
 
-Scrivener: https://www.literatureandlatte.com/scrivener/overview
+Scrivener: https://www.literatureandlatte.com/scrivener/overview  
+
+Storyboarding:  
+https://wonderunit.com/storyboarder/  
+https://www.storyboardthat.com/  
+https://milanote.com/product/storyboarding
 
 ## Project Management
 
@@ -106,3 +120,55 @@ Gantt Charts: https://www.projectmanager.com/gantt-chart
 Teamwork (Alt): https://cityuniversityofnewyork.teamwork.com/#/home/dashboards
 
 Notion: https://www.notion.so/ (for note taking & documentation)
+
+## Free Assets
+
+Objects:
+https://poly.google.com/
+https://www.turbosquid.com/Search/3D-Models/free
+https://sketchfab.com/
+https://assetstore.unity.com/
+
+Textures:
+https://quixel.com/megascans
+https://texture.ninja/
+http://www.mayang.com/textures/
+http://texturelib.com/
+http://texturer.com/
+https://freestocktextures.com/
+http://www.freepik.com/free-vectors/textures
+http://www.textures.com/
+http://www.textureking.com/
+http://www.texturemate.com/
+http://www.wildtextures.com/
+https://lostandtaken.com/downloads/category/metal/rust/
+https://speckyboy.com/30-free-high-resolution-texture-packs/
+http://texturify.com/
+https://3dtextures.me/
+
+SFX:
+https://www.soundrangers.com/
+http://www.sounddogs.com/
+https://www.freesound.org/browse/
+https://www.partnersinrhyme.com/pir/PIRsfx.shtml
+https://audiojungle.net/
+https://www.audioblocks.com/
+http://www.freesfx.co.uk/
+http://www.free-sfx.com/
+http://www.zapsplat.com/
+http://www.audiomicro.com/free-sound-effects
+http://soundbible.com/free-sound-effects-1.html
+http://www.hongkiat.com/blog/55-great-websites-to-download-free-sound-effects/
+
+Music:
+www.premiumbeat.com/
+http://videogamecaster.com/royalty-free-music-and-sounds
+http://www.dl-sounds.com/royalty-free/category/game-film/video-game/
+https://machinimasound.com/
+http://soundimage.org/fantasywonder/
+http://www.playonloop.com/music-loops-category/videogame/
+
+Fonts:
+https://www.1001freefonts.com/
+https://www.dafont.com/
+https://www.urbanfonts.com/free-fonts.htm
