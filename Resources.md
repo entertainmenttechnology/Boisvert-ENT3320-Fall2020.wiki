@@ -44,7 +44,9 @@ https://learn.unrealengine.com/course/2436628?r=False&ts=637358005340924370
 Source Control - Set Up for Unreal Projects in Git (4:26 to 21:35)
 https://www.youtube.com/watch?v=faYmvw_Pd-A
 
-Blueprints:
+Blueprints Overview:
+Deconstruction of Nodes:
+https://www.youtube.com/watch?v=DgT7dw3mZ4w&list=PL4G2bSPE_8unF3HAKbVg8dh_CFM9rI3b8&index=5
 
 Kickstart: https://learn.unrealengine.com/course/3537777?r=False&ts=637357999744189178
 
@@ -53,6 +55,126 @@ https://learn.unrealengine.com/course/2436619?r=False&ts=637357999160984428
 
 Building Better Pipelines:
 https://learn.unrealengine.com/course/2436634?r=False&ts=637358003972723650
+
+Blueprint Specifics:
+
+Useful Nodes:
+
+Flip Flop Node:
+https://www.youtube.com/watch?v=HoLiSLGilkE&list=PL4G2bSPE_8unF3HAKbVg8dh_CFM9rI3b8
+
+Switch Statement (for Randomization):
+https://www.youtube.com/watch?v=gmq8mA37Fw4&list=PL4G2bSPE_8unF3HAKbVg8dh_CFM9rI3b8&index=3
+
+Dialogue Boxes
+
+Basic:
+https://www.youtube.com/watch?v=dp-thzGn7gg
+
+Dialogue System (PT 1):
+https://www.youtube.com/watch?v=vho7w6rUU7A
+
+Dialogue System (PT 2):
+https://www.youtube.com/watch?v=2kHbhYn4I6E
+
+Dialogue System (PT 3):
+https://www.youtube.com/watch?v=ukx4Umhlqic
+
+Dialogue System (PT 4):
+https://www.youtube.com/watch?v=97Y8QjJDCtE
+
+Advanced (Questions):
+https://www.youtube.com/watch?v=aBZMhCx5Rlo
+
+
+Audio Triggers
+
+Basic Trigger:
+https://www.youtube.com/watch?v=gB0advwOFa8
+
+Music & Sound for Ambience:
+https://www.youtube.com/watch?v=u1iwQBwafNI
+
+
+Mapping Controls
+
+Basic Overview for Key Press & Game Pad Widgets:
+https://www.youtube.com/watch?v=G_kFa-V1rGs&list=PLaEAPX6ZtxoLtX55_UuuXHYdoQws9D8gk&index=77
+
+Game Pad UMG Control (PT1):
+https://www.youtube.com/watch?v=Sss_Oj8tK9g
+
+Game Pad UMG Control (PT2):
+https://www.youtube.com/watch?v=s6W7SoO9lkA
+
+Many others in the series, depending upon type of system…
+
+Doors  
+
+Basic:
+https://www.youtube.com/watch?v=CNeVovWGNzE&list=PLaEAPX6ZtxoLtX55_UuuXHYdoQws9D8gk&index=21
+
+A Series of Different Kinds of Interaction:
+https://www.youtube.com/playlist?list=PL4G2bSPE_8umeKWSfpD-RtzPojlwoTmBq
+
+Object Pick Up
+
+Basic: https://www.youtube.com/watch?v=HnR1Gf5gXcY&list=PLaEAPX6ZtxoLtX55_UuuXHYdoQws9D8gk&index=37
+
+Teleportation:
+https://www.youtube.com/watch?v=RDiMoPDFlBc&list=PLaEAPX6ZtxoLtX55_UuuXHYdoQws9D8gk&index=62
+
+AI
+
+Basic Roaming AI & Dialogue
+https://www.youtube.com/watch?v=bdc-1hAfhow&list=PLaEAPX6ZtxoLtX55_UuuXHYdoQws9D8gk&index=12
+
+PT 1: Decision Tree
+https://www.youtube.com/watch?v=zNJEvAGiw7w
+
+PT 2: Perception System
+https://www.youtube.com/watch?v=X5l0u7M-ILo
+
+PT 3: Chasing Player
+https://www.youtube.com/watch?v=VPHKMawXlkA
+
+PT 4: Patrolling
+https://www.youtube.com/watch?v=eLI6TOXaG5k
+
+PT 5: Patrolling Cont.
+https://www.youtube.com/watch?v=bZPcWjyW9Ro
+
+PT 6: Guard AI - Combing All of the Above
+https://www.youtube.com/watch?v=roXx6CI3hzc
+
+PT 7: Guard Searching - Add Realism to Stealth
+https://www.youtube.com/watch?v=vRmewrVVQg4
+
+PT 8: Melee Attacks
+https://www.youtube.com/watch?v=3w564ZX5sb4
+
+PT 9: Melee Attacks Cont.
+https://www.youtube.com/watch?v=HuH3MTWGDNk
+
+PT 10: Hearing Perception
+https://www.youtube.com/watch?v=sbV7MT1nn28
+
+PT 11: Damage Sensing
+https://www.youtube.com/watch?v=sbV7MT1nn28
+
+Mini Maps:
+
+Basic:
+https://www.youtube.com/watch?v=EQgmt20knLo
+
+Advanced (PT 1):
+https://www.youtube.com/watch?v=Z6qzaT4ZOh0
+
+Advanced (PT 2):
+https://www.youtube.com/watch?v=ur6qPtr1wwM
+
+Advanced (PT 3):
+https://www.youtube.com/watch?v=rsRIdE8Lfjw
 
 ## 2D/3D Assets - Maya Demo
 
