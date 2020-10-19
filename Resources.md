@@ -200,6 +200,13 @@ Lesson 8: https://www.youtube.com/watch?v=0lOZNFOIml0
 Lesson 9: https://www.youtube.com/watch?v=WUcYKMe-rjQ  
 Lesson 10: https://www.youtube.com/watch?v=abBHJWSlYgM
 
+Materials & Texturing:
+https://www.youtube.com/watch?v=T-fFpmBYP_Q
+
+Intro to Arnold (PT 1 & 2):
+https://www.youtube.com/watch/?v=EHwxjbu5Nb8
+https://www.youtube.com/watch?v=yAxw_jgn7DY
+
 Unreal & Quixel: https://www.youtube.com/watch?v=KhTPayu_YUs
 
 Photorealism with Quixel: https://learn.unrealengine.com/course/3544467?r=False&ts=637358023989243902
