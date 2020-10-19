@@ -45,6 +45,7 @@ Source Control - Set Up for Unreal Projects in Git (4:26 to 21:35)
 https://www.youtube.com/watch?v=faYmvw_Pd-A
 
 Blueprints Overview:
+
 Deconstruction of Nodes:
 https://www.youtube.com/watch?v=DgT7dw3mZ4w&list=PL4G2bSPE_8unF3HAKbVg8dh_CFM9rI3b8&index=5
 
@@ -58,7 +59,7 @@ https://learn.unrealengine.com/course/2436634?r=False&ts=637358003972723650
 
 Blueprint Specifics:
 
-Useful Nodes:
+// Useful Nodes
 
 Flip Flop Node:
 https://www.youtube.com/watch?v=HoLiSLGilkE&list=PL4G2bSPE_8unF3HAKbVg8dh_CFM9rI3b8
@@ -66,7 +67,7 @@ https://www.youtube.com/watch?v=HoLiSLGilkE&list=PL4G2bSPE_8unF3HAKbVg8dh_CFM9rI
 Switch Statement (for Randomization):
 https://www.youtube.com/watch?v=gmq8mA37Fw4&list=PL4G2bSPE_8unF3HAKbVg8dh_CFM9rI3b8&index=3
 
-Dialogue Boxes
+// Dialogue Boxes
 
 Basic:
 https://www.youtube.com/watch?v=dp-thzGn7gg
@@ -86,8 +87,7 @@ https://www.youtube.com/watch?v=97Y8QjJDCtE
 Advanced (Questions):
 https://www.youtube.com/watch?v=aBZMhCx5Rlo
 
-
-Audio Triggers
+// Audio Triggers
 
 Basic Trigger:
 https://www.youtube.com/watch?v=gB0advwOFa8
@@ -95,8 +95,7 @@ https://www.youtube.com/watch?v=gB0advwOFa8
 Music & Sound for Ambience:
 https://www.youtube.com/watch?v=u1iwQBwafNI
 
-
-Mapping Controls
+// Mapping Controls
 
 Basic Overview for Key Press & Game Pad Widgets:
 https://www.youtube.com/watch?v=G_kFa-V1rGs&list=PLaEAPX6ZtxoLtX55_UuuXHYdoQws9D8gk&index=77
@@ -109,7 +108,7 @@ https://www.youtube.com/watch?v=s6W7SoO9lkA
 
 Many others in the series, depending upon type of system…
 
-Doors  
+// Doors  
 
 Basic:
 https://www.youtube.com/watch?v=CNeVovWGNzE&list=PLaEAPX6ZtxoLtX55_UuuXHYdoQws9D8gk&index=21
@@ -117,14 +116,15 @@ https://www.youtube.com/watch?v=CNeVovWGNzE&list=PLaEAPX6ZtxoLtX55_UuuXHYdoQws9D
 A Series of Different Kinds of Interaction:
 https://www.youtube.com/playlist?list=PL4G2bSPE_8umeKWSfpD-RtzPojlwoTmBq
 
-Object Pick Up
+// Object Pick Up
 
 Basic: https://www.youtube.com/watch?v=HnR1Gf5gXcY&list=PLaEAPX6ZtxoLtX55_UuuXHYdoQws9D8gk&index=37
 
-Teleportation:
+// Teleportation
+
 https://www.youtube.com/watch?v=RDiMoPDFlBc&list=PLaEAPX6ZtxoLtX55_UuuXHYdoQws9D8gk&index=62
 
-AI
+// AI
 
 Basic Roaming AI & Dialogue
 https://www.youtube.com/watch?v=bdc-1hAfhow&list=PLaEAPX6ZtxoLtX55_UuuXHYdoQws9D8gk&index=12
@@ -162,7 +162,7 @@ https://www.youtube.com/watch?v=sbV7MT1nn28
 PT 11: Damage Sensing
 https://www.youtube.com/watch?v=sbV7MT1nn28
 
-Mini Maps:
+// Mini Maps
 
 Basic:
 https://www.youtube.com/watch?v=EQgmt20knLo
@@ -218,6 +218,9 @@ https://www.mixamo.com/
 
 Daz 3D
 https://www.daz3d.com/
+
+Mixamo to Unreal Pipeline:  
+https://www.youtube.com/watch?v=FcWhE9SMry8&list=PLaEAPX6ZtxoLtX55_UuuXHYdoQws9D8gk&index=74
 
 ## Audio & Sound Engineers
 
