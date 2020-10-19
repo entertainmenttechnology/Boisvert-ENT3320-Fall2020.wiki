@@ -91,6 +91,12 @@ https://www.youtube.com/watch?v=SVhOfyziemU
 Quick Rig Maya
 https://www.youtube.com/watch?v=c538zkwxgTQ
 
+Mixamo
+https://www.mixamo.com/
+
+Daz 3D
+https://www.daz3d.com/
+
 ## Audio & Sound Engineers
 
 Dynamic Audio:
