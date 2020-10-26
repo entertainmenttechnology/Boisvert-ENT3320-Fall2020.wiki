@@ -211,6 +211,9 @@ Unreal & Quixel: https://www.youtube.com/watch?v=KhTPayu_YUs
 
 Photorealism with Quixel: https://learn.unrealengine.com/course/3544467?r=False&ts=637358023989243902
 
+UV Mapping 
+https://www.youtube.com/watch?v=fbb7y2Ne-Pg
+
 Make Human Basics
 https://www.youtube.com/watch?v=iXyIBL4WQDg
 
