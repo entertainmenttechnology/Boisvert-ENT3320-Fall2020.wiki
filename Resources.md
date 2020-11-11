@@ -211,26 +211,24 @@ Unreal & Quixel: https://www.youtube.com/watch?v=KhTPayu_YUs
 
 Photorealism with Quixel: https://learn.unrealengine.com/course/3544467?r=False&ts=637358023989243902
 
-UV Mapping 
-https://www.youtube.com/watch?v=fbb7y2Ne-Pg
+UV Mapping: https://www.youtube.com/watch?v=fbb7y2Ne-Pg
 
-Make Human Basics
-https://www.youtube.com/watch?v=iXyIBL4WQDg
+Make Human Basics: https://www.youtube.com/watch?v=iXyIBL4WQDg
 
-Rigging with Rigify
-https://www.youtube.com/watch?v=SVhOfyziemU
+Rigging with Rigify: https://www.youtube.com/watch?v=SVhOfyziemU
 
-Quick Rig Maya
-https://www.youtube.com/watch?v=c538zkwxgTQ
+Quick Rig Maya: https://www.youtube.com/watch?v=c538zkwxgTQ
 
-Mixamo
-https://www.mixamo.com/
+Mixamo: https://www.mixamo.com/
 
-Daz 3D
-https://www.daz3d.com/
+Daz 3D: https://www.daz3d.com/
 
-Mixamo to Unreal Pipeline:  
-https://www.youtube.com/watch?v=FcWhE9SMry8&list=PLaEAPX6ZtxoLtX55_UuuXHYdoQws9D8gk&index=74
+Mixamo to Unreal Pipeline:  https://www.youtube.com/watch?v=FcWhE9SMry8&list=PLaEAPX6ZtxoLtX55_UuuXHYdoQws9D8gk&index=74  
+
+Retargeting Animations from Mannequin to Custom Character in Unreal (Basic):  https://www.youtube.com/watch?v=4TrLiekYABY
+
+Retargeting with Bone Remapping in Unreal: https://www.youtube.com/watch?v=4TrLiekYABY
+
 
 ## Audio & Sound Engineers
 
