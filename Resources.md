@@ -229,6 +229,9 @@ Retargeting Animations from Mannequin to Custom Character in Unreal (Basic):  ht
 
 Retargeting with Bone Remapping in Unreal: https://www.youtube.com/watch?v=4TrLiekYABY
 
+Retargeting Skeleton: https://www.youtube.com/watch?v=JkcJ5bjGPsg
+
+Retargeting Animation: https://www.youtube.com/watch?v=xy9aLbZLdeA&t=16s
 
 ## Audio & Sound Engineers
 
