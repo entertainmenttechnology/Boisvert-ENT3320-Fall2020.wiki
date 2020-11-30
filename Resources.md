@@ -233,6 +233,12 @@ Retargeting Skeleton: https://www.youtube.com/watch?v=JkcJ5bjGPsg
 
 Retargeting Animation: https://www.youtube.com/watch?v=xy9aLbZLdeA&t=16s
 
+Animation Export for Unreal:
+https://www.youtube.com/watch?v=jym60Jnet90
+
+Animation Prep for Unreal (Baking Animations):
+https://www.youtube.com/watch?v=K29WNGQH2lk
+
 ## Audio & Sound Engineers
 
 Dynamic Audio:
