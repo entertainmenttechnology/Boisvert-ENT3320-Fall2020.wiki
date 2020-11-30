@@ -333,6 +333,7 @@ http://www.dl-sounds.com/royalty-free/category/game-film/video-game/
 https://machinimasound.com/  
 http://soundimage.org/fantasywonder/  
 http://www.playonloop.com/music-loops-category/videogame/
+http://www.echothief.com/
 
 Fonts:  
 https://www.1001freefonts.com/  
