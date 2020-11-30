@@ -244,6 +244,24 @@ https://learn.unrealengine.com/course/3551785?r=False&ts=637358004935093662
 Ambient & Procedural Sound Design:
 https://learn.unrealengine.com/course/3547811?r=False&ts=637358004470868553
 
+Unreal File Formats:
+
+https://docs.unrealengine.com/en-US/Engine/Audio/WAV/index.html
+
+https://docs.unrealengine.com/en-US/Engine/Audio/Overview/index.html#:~:text=Unreal%20Engine%204%20(UE4)%20supports,16%2Dbit%20format%20PCM%20files
+
+Unreal Audio Importing:
+https://docs.unrealengine.com/en-US/Engine/Content/Importing/HowTo/ImportingAudio/index.html
+
+Basic Audio Cue
+https://www.youtube.com/watch?v=zh7jI2D7hhE
+
+State of Audio 4.25
+https://www.youtube.com/watch?v=wux2TZHwmck
+
+Audio & Blueprints
+https://www.youtube.com/watch?v=qFHSm8qfCBA
+
 ## Narrative Design
 
 Scrivener: https://www.literatureandlatte.com/scrivener/overview  
