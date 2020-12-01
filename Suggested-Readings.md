@@ -1,3 +1,0 @@
-## Speculative Design
-
-## World Building
