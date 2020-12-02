@@ -176,8 +176,13 @@ https://www.youtube.com/watch?v=ur6qPtr1wwM
 Advanced (PT 3):
 https://www.youtube.com/watch?v=rsRIdE8Lfjw
 
-MiniGames (Lock Picking):  
-https://www.youtube.com/watch?v=P4gZmOQloHk 
+// MiniGames 
+ 
+Lock Picking: https://www.youtube.com/watch?v=P4gZmOQloHk 
+
+// Sound Cues
+
+Basic: https://www.youtube.com/watch?v=rZhrjHSN_II
 
 ## 2D/3D Assets - Maya Demo
 
