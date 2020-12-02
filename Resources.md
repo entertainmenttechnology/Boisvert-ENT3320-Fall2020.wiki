@@ -91,9 +91,13 @@ https://www.youtube.com/watch?v=aBZMhCx5Rlo
 
 Basic Trigger:
 https://www.youtube.com/watch?v=gB0advwOFa8
+https://www.youtube.com/watch?v=XTwIhQHsCB4
 
 Music & Sound for Ambience:
 https://www.youtube.com/watch?v=u1iwQBwafNI
+
+Sound Cues:  
+https://www.youtube.com/watch?v=rZhrjHSN_II
 
 // Mapping Controls
 
@@ -179,10 +183,6 @@ https://www.youtube.com/watch?v=rsRIdE8Lfjw
 // MiniGames 
  
 Lock Picking: https://www.youtube.com/watch?v=P4gZmOQloHk 
-
-// Sound Cues
-
-Basic: https://www.youtube.com/watch?v=rZhrjHSN_II
 
 ## 2D/3D Assets - Maya Demo
 
